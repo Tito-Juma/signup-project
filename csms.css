@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+    
+}
+.container {
+    display: flex;
+    width: 70%;
+    height: 100vh;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: aliceblue;
+    gap: 20px;
+}
+
+.emp-form{
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.10);
+    gap: 7px;
+}
+label{
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"]
+input[type="password"]{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 3px;
+
+}
+ input[type="submit"],
+ input[type="buttoon"] {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
+    margin-top: 3px;
+
+ }
+ .reset{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+ }
+  .canc{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+  }
+ .canc :hover {
+    background-color: purple;
+ }
+.user-form{
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    gap: 7px;;
+}
+.vist-form {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.10);
+    gap: 7px;
+}
+
